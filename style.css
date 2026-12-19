@@ -1,0 +1,41 @@
+body {
+    background: #000000;
+    margin: 0;
+    min-height: 100vh;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+#flower {
+    font-family: monospace;
+    white-space: pre;
+    color: #F4A7C5;
+    margin-bottom: 0;
+    font-size: min(16px, 2.5vw, 1.8vh);
+    line-height: 1;
+}
+#animationButton{
+    background-color: transparent;
+    border: 1px solid #F4A7C5;
+    color: #F4A7C5;
+    font-family: monospace;
+    padding: 8px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: -25px;
+}
+#animationButton:hover {
+    background: #F4A7C5;
+    color: #160D24;
+}
+
+#animationButton:focus-visible {
+    outline: 2px solid #F5D76E;
+    outline-offset: 4px;
+}
