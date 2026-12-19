@@ -4,7 +4,7 @@
 
 Cosmos in Motion is an interactive ASCII art project that explores the relationship between mathematics, programming, and nature.
 
-The project features a colorful cosmos flower that continuously rotates in three-dimensional space. Unlike traditional frame-based animation, the artwork is procedurally generated using mathematical calculations and JavaScript.
+The project features a colorful cosmo flower that continuously rotates in three-dimensional space. Unlike traditional frame-based animation, the artwork is procedurally generated using mathematical calculations and JavaScript.
 The project combines ASCII and Unicode characters to create a digital representation of a flower without relying on external graphics or animation libraries.
 
 ## Project Objective
